@@ -1,0 +1,15 @@
+DIE ERFSTUK — ONLINE STORE v1.2
+
+BELANGRIK: Alle handelsmerkbeelde is direk in index.html ingebed as data-URI's.
+Die app benodig dus NIE die aparte PNG/JPG-lêers om die logo, hoofkunswerk of favicon te vertoon nie.
+
+GitHub Pages:
+1. Laai index.html na die root van jou GitHub repository.
+2. Gaan na Settings > Pages.
+3. Kies Deploy from a branch, kies jou branch (gewoonlik main) en /(root).
+4. Save en wag vir GitHub Pages om te publiseer.
+
+Die drie aparte beeldlêers is slegs vir hergebruik buite die app.
+
+LET WEL: Hierdie weergawe se bestaande bestel-/produkberging bly plaaslik in die blaaier.
+Dit is nie 'n gedeelde multi-kliënt databasis nie.
